@@ -5,15 +5,83 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyecto Web Ejemplo</title>
-    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #9face6);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header{
+            background-color: #2c3e50;
+            color: white;
+            padding: 30px;
+        }
+
+        nav{
+            background-color: #34495e;
+            padding: 10px;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        main{
+            padding: 40px;
+        }
+
+        .card{
+            background-color: white;
+            width: 60%;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        footer{
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
 </head>
+
 <body>
+
     <header>
-        <h1>Bienvenido a mi Proyecto Web</h1>
+        <h1>Proyecto Web Ejemplo</h1>
+        <p>Actividad de Git y GitHub</p>
     </header>
 
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contacto</a>
+    </nav>
+
     <main>
-        <p>Este proyecto fue creado para la actividad de Git y GitHub.</p>
+        <div class="card">
+            <h2>Bienvenido</h2>
+            <p>
+                Este proyecto fue desarrollado para practicar la creación de
+                repositorios, ramas, commits, pull requests y resolución de
+                conflictos utilizando Git y GitHub.
+            </p>
+        </div>
     </main>
+
+    <footer>
+        <p>© 2025 Proyecto Web Ejemplo - Git y GitHub</p>
+    </footer>
+
 </body>
 </html>
